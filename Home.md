@@ -10,9 +10,9 @@ This project is based on codeplex project Virtual Router. Thanks for providing s
 
 The first version of the programm was developed by Chris Pietschmann in 2009. In December 2012, I updated the first version and fixed all the bugs, then launched the 1.0 version which marks a new mindset also featuring tablet detection.
 
-Throughout 2012, the programm has been [url:updated constantly|http://virtualroutermanager.codeplex.com/releases] and we have received tons of [url:feedback|http://virtualroutermanager.codeplex.com/discussions] and [url:requests|http://virtualroutermanager.codeplex.com/workitem/list/basic]. In March 2013 we moved to [url:CodePlex.com] in order to quickly accommodate the frequent updates and to involve more people.
+Throughout 2012, the programm has been [updated constantly](http://virtualroutermanager.codeplex.com/releases) and we have received tons of [feedback](http://virtualroutermanager.codeplex.com/discussions) and [requests](http://virtualroutermanager.codeplex.com/workitem/list/basic). In March 2013 we moved to [Codeplex](http://codeplex.com/) in order to quickly accommodate the frequent updates and to involve more people.
 
-We added tests to the cource code that show the coverage of the Virtual Router Manager.
+We added tests to the source code that show the coverage of the Virtual Router Manager.
 
 We also acquired [http://maton.com.ua/en/virtualroutermanager](http://maton.com.ua/en/virtualroutermanager) will be the landing page promoting the docs and future versions.
 
@@ -27,8 +27,3 @@ Developers, web designers and newbies who want to quickly detect mobile devices 
 * Greatly GUI impovements
 * Extend information about connected devices
 * Historing information about previously connected devices
-
-## Also you can read
-[Frequently Asked Questions]
-[Road to 1.0]
-[Usage]
